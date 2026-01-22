@@ -1,0 +1,8 @@
+pdfplumber==0.11.4
+pymupdf==1.24.10
+scikit-learn==1.5.2
+numpy<2
+pydantic==2.9.2
+tqdm==4.66.5
+joblib==1.4.2
+
